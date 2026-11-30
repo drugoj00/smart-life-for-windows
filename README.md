@@ -14,18 +14,17 @@ A free Windows program that shows the sockets and switches of your Smart Life (T
 
 ## Download
 
-**Version 8.0.** [SmartLifeForWindows-8.0.exe](https://github.com/drugoj00/smart-life-for-windows/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/smart-life-for-windows/releases)
+**Version 9.0.** [SmartLifeForWindows-9.0.exe](https://github.com/drugoj00/smart-life-for-windows/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/smart-life-for-windows/releases)
 
-SHA-256: `56866d80c563cabdb2ae7c124e771fd090583fce85d7204670d5a09b18c174f6`
+SHA-256: `c36edaaae76266d7cff1e83b3ae4c24526f491d1fae73c4cf0c8d834b3c23662`
 
-## What's new in 8.0
+## What's new in 9.0
 
-- Live video from cameras and video peepholes
-- Active buttons are filled with colour, inactive ones outlined
+- Pan/tilt arrows right in the camera video window (for cameras that support it)
+- “Tuya camera portal” button: opens the web portal in your browser, QR sign-in on the site itself
+- Select and copy text in any window of the program
 
-**Fixed:**
-
-- The update check failed when GitHub limited requests.
+Thanks to [Talon](https://4pda.to/forum/index.php?showuser=23936) for pointing to the portal.
 
 ## Features
 
@@ -33,6 +32,7 @@ SHA-256: `56866d80c563cabdb2ae7c124e771fd090583fce85d7204670d5a09b18c174f6`
 - Wide tiles: any tile can be stretched to two columns with a right click or the “Wide tile” checkbox in the device window (like the “P C” card in the app).
 - Temperature and humidity sensors: a tile with temperature, humidity and battery level; the device window has the °C/°F unit, limits, alarms and sensitivity (limits are sent only with the Apply button).
 - IR hub and IR remotes: the tile and the window explain that they are controlled in the Smart Life app; the app’s scenes with their buttons can be run from the Scenes tab.
+- Cameras and video peepholes: the tile opens a window with live video; cameras that support panning get arrows (hold to turn, release to stop) and a “Tuya camera portal” button (a web portal in your browser, QR sign-in on the site itself).
 - Device window: click a tile to open a window with a big button, electricity (power, voltage, current, energy), the socket timer and settings, as in the Smart Life app.
 - Tile order: drag tiles with the mouse, the order is remembered for each home (by default as Tuya returns it).
 - Hiding and order: IR remotes and devices without control are hidden with a right-click (“Hide from the list”) or all at once in “⋯”; nothing is deleted in the Smart Life account, hidden items do not come back when the list refreshes, the “Hidden” button above the list shows them and returns them. Cloud and own scenes are hidden the same way. The order of tiles and scenes is changed by dragging or by a right-click: “Order” → “To the start”, “Up”, “Down”, “To the end”.
@@ -103,7 +103,7 @@ Windows 10 (version 1809 or newer) or Windows 11 (64-bit); a Smart Life (or Tuya
 
 ### 1. Installation
 
-Download the installer SmartLifeForWindows-8.0.exe and run it. Windows asks for permission: the program is installed into C:\Program Files\SmartLifeForWindows. If you decline, it goes into your user folder. In the installer window you can add a desktop shortcut (off by default) and launch the program right away. A Start menu shortcut is always created. The installer language (Russian, Ukrainian, English) follows the Windows language and can be changed with the list in the top right corner of the window.
+Download the installer SmartLifeForWindows-9.0.exe and run it. Windows asks for permission: the program is installed into C:\Program Files\SmartLifeForWindows. If you decline, it goes into your user folder. In the installer window you can add a desktop shortcut (off by default) and launch the program right away. A Start menu shortcut is always created. The installer language (Russian, Ukrainian, English) follows the Windows language and can be changed with the list in the top right corner of the window.
 
 Uninstall it the usual way: Windows Settings → Apps. The uninstaller asks whether to delete the saved sign-in too.
 
