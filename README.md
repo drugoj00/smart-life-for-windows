@@ -14,11 +14,18 @@ A free Windows program that shows the sockets and switches of your Smart Life (T
 
 ## Download
 
-**Version 12.0.** [SmartLifeForWindows-12.0.exe](https://github.com/drugoj00/smart-life-for-windows/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/smart-life-for-windows/releases)
+**Version 13.0.** [SmartLifeForWindows-13.0.exe](https://github.com/drugoj00/smart-life-for-windows/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/smart-life-for-windows/releases)
 
-SHA-256: `1bcb6f43dcb112bf26641d4bdaef163116853f1b2a1572cdc8223973b874e91c`
+SHA-256: `66151f6a95f96740d17a2939c15cd0f80cf80006215bb010e3fe670c1735fe90`
 
-## What's new in 12.0
+## What's new in 13.0
+
+A new “Recordings from the card” window (the “⋯” menu): choose a folder or the memory card from the camera, and the program assembles the events into ordinary mp4 files with sound  
+The list shows each event with its date, time, length and thumbnail; you can save each event as a separate file, one file per day, or everything selected as one file  
+H.265 video is not re-encoded, a day of 82 events is assembled in a few seconds; for old players and phones there is a “Compatible (H.264)” checkbox, off by default (slower, larger files)  
+Audio only can be saved as WAV or as M4A (smaller)
+
+## What was new in 12.0
 
 Thermometers and other sensors for which the cloud returns no data show values from the sensor’s own messages (for one known model so far)  
 Until the first message from the sensor, the tile says “waiting for sensor data”, the last values are kept for 12 hours  
@@ -125,7 +132,7 @@ Windows 10 (version 1809 or newer) or Windows 11 (64-bit); a Smart Life (or Tuya
 
 ### 1. Installation
 
-Download the installer SmartLifeForWindows-12.0.exe and run it. Windows asks for permission: the program is installed into C:\Program Files\SmartLifeForWindows. If you decline, it goes into your user folder. In the installer window you can add a desktop shortcut (off by default) and launch the program right away. A Start menu shortcut is always created. The installer language (Russian, Ukrainian, English) follows the Windows language and can be changed with the list in the top right corner of the window.
+Download the installer SmartLifeForWindows-13.0.exe and run it. Windows asks for permission: the program is installed into C:\Program Files\SmartLifeForWindows. If you decline, it goes into your user folder. In the installer window you can add a desktop shortcut (off by default) and launch the program right away. A Start menu shortcut is always created. The installer language (Russian, Ukrainian, English) follows the Windows language and can be changed with the list in the top right corner of the window.
 
 Uninstall it the usual way: Windows Settings → Apps. The uninstaller asks whether to delete the saved sign-in too.
 
