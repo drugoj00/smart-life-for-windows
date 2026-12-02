@@ -14,11 +14,19 @@ A free Windows program that shows the sockets and switches of your Smart Life (T
 
 ## Download
 
-**Version 10.0.** [SmartLifeForWindows-10.0.exe](https://github.com/drugoj00/smart-life-for-windows/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/smart-life-for-windows/releases)
+**Version 11.0.** [SmartLifeForWindows-11.0.exe](https://github.com/drugoj00/smart-life-for-windows/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/smart-life-for-windows/releases)
 
 SHA-256: `1bcb6f43dcb112bf26641d4bdaef163116853f1b2a1572cdc8223973b874e91c`
 
-## What's new in 10.0
+## What's new in 11.0
+
+IR remote buttons: air conditioners, TVs and other devices (QR login)  
+Values of devices for which the cloud returned no data in the list  
+Camera video and rotation lag less  
+Socket shortcuts remember the device number  
+Fixed: disabled buttons and fields now look disabled, a scenario shortcut with quotes, a repeated command in the server agent
+
+## What was new in 10.0
 
 - Live video button for a peephole for which the cloud passes no codes
 - Four ways to get video instead of two, and a second attempt
@@ -110,7 +118,7 @@ Windows 10 (version 1809 or newer) or Windows 11 (64-bit); a Smart Life (or Tuya
 
 ### 1. Installation
 
-Download the installer SmartLifeForWindows-10.0.exe and run it. Windows asks for permission: the program is installed into C:\Program Files\SmartLifeForWindows. If you decline, it goes into your user folder. In the installer window you can add a desktop shortcut (off by default) and launch the program right away. A Start menu shortcut is always created. The installer language (Russian, Ukrainian, English) follows the Windows language and can be changed with the list in the top right corner of the window.
+Download the installer SmartLifeForWindows-11.0.exe and run it. Windows asks for permission: the program is installed into C:\Program Files\SmartLifeForWindows. If you decline, it goes into your user folder. In the installer window you can add a desktop shortcut (off by default) and launch the program right away. A Start menu shortcut is always created. The installer language (Russian, Ukrainian, English) follows the Windows language and can be changed with the list in the top right corner of the window.
 
 Uninstall it the usual way: Windows Settings → Apps. The uninstaller asks whether to delete the saved sign-in too.
 
