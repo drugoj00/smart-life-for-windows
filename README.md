@@ -14,11 +14,21 @@ A free Windows program that shows the sockets and switches of your Smart Life (T
 
 ## Download
 
-**Version 14.0.** [SmartLifeForWindows-14.0.exe](https://github.com/drugoj00/smart-life-for-windows/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/smart-life-for-windows/releases)
+**Version 15.0.** [SmartLifeForWindows-15.0.exe](https://github.com/drugoj00/smart-life-for-windows/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/smart-life-for-windows/releases)
 
-SHA-256: `38fec65fd90f42cb35b2f15036643c83b2874e6c3f12057e11072428a09726c6`
+SHA-256: `ca777b423243e682437f7912e7f5a403e29f96945b6776645f74e4d74a1ea6e2`
 
-## What's new in 14.0
+## What's new in 15.0
+
+When Tuya refuses because of too frequent requests, the device list stays on screen and the status line says how many seconds later the program will try again; the pause grows after repeated refusals  
+When signing in by email and password (Smart Life and Tuya Smart), the device list is saved to disk and shown immediately at launch  
+When signed in by email, the cloud is asked no more than once every two minutes, and all cloud requests go with a pause between them
+
+**Fixed:**  
+The "Tuya replied Frequently Invoke" message and the device list disappearing when signed in by email  
+When signed in by QR code, a cloud error reply no longer turns into an empty list of devices or scenes, the previous list stays
+
+## What was new in 14.0
 
 After an update from the program the new version always opens; a leftover copy in the tray closes itself  
 The folders “программа.старая” and “программа.новая” are deleted after an update  
@@ -65,7 +75,7 @@ Fixed: disabled buttons and fields now look disabled, a scenario shortcut with q
 
 ## Features
 
-- Socket tiles grouped by home: name, state (on, off, offline) and a large round power button like in the Smart Life app. The state refreshes by itself every 12 seconds.
+- Socket tiles grouped by home: name, state (on, off, offline) and a large round power button like in the Smart Life app. The state refreshes by itself every 12 seconds (every two minutes when signed in by email).
 - Wide tiles: any tile can be stretched to two columns with a right click or the “Wide tile” checkbox in the device window (like the “P C” card in the app).
 - Temperature and humidity sensors: a tile with temperature, humidity and battery level; the device window has the °C/°F unit, limits, alarms and sensitivity (limits are sent only with the Apply button).
 - IR hub and IR remotes: the tile and the window explain that they are controlled in the Smart Life app; the app’s scenes with their buttons can be run from the Scenes tab.
@@ -140,7 +150,7 @@ Windows 10 (version 1809 or newer) or Windows 11 (64-bit); a Smart Life (or Tuya
 
 ### 1. Installation
 
-Download the installer SmartLifeForWindows-14.0.exe and run it. Windows asks for permission: the program is installed into C:\Program Files\SmartLifeForWindows. If you decline, it goes into your user folder. In the installer window you can add a desktop shortcut (off by default) and launch the program right away. A Start menu shortcut is always created. The installer language (Russian, Ukrainian, English) follows the Windows language and can be changed with the list in the top right corner of the window.
+Download the installer SmartLifeForWindows-15.0.exe and run it. Windows asks for permission: the program is installed into C:\Program Files\SmartLifeForWindows. If you decline, it goes into your user folder. In the installer window you can add a desktop shortcut (off by default) and launch the program right away. A Start menu shortcut is always created. The installer language (Russian, Ukrainian, English) follows the Windows language and can be changed with the list in the top right corner of the window.
 
 Uninstall it the usual way: Windows Settings → Apps. The uninstaller asks whether to delete the saved sign-in too.
 
@@ -164,7 +174,7 @@ The user code is remembered. After that the program signs in by itself and renew
 
 ### 3. Main window
 
-At the top is a button with the name of the current home: click it and a list of all homes of the account opens (as in the Smart Life app); choose the one you need. The program remembers the last open home (the screen to open at start is chosen in “⋯”). Next to it are the “Devices”, “Scenes”, “My scenes” and “Schedules” tabs; “Devices” returns to the home’s tiles from any tab (Esc and Backspace do the same). Below are the socket tiles of the selected home. A tile shows the name, the state (on, off, offline) and a round power button: green when on, grey when off, dimmed with a dashed border when the device is offline. Press the button to toggle the socket. The search box at the top finds sockets by name; “Refresh” updates the state at once (otherwise it updates by itself every 12 seconds). Sockets toggled on the phone are picked up within a few seconds.
+At the top is a button with the name of the current home: click it and a list of all homes of the account opens (as in the Smart Life app); choose the one you need. The program remembers the last open home (the screen to open at start is chosen in “⋯”). Next to it are the “Devices”, “Scenes”, “My scenes” and “Schedules” tabs; “Devices” returns to the home’s tiles from any tab (Esc and Backspace do the same). Below are the socket tiles of the selected home. A tile shows the name, the state (on, off, offline) and a round power button: green when on, grey when off, dimmed with a dashed border when the device is offline. Press the button to toggle the socket. The search box at the top finds sockets by name; “Refresh” updates the state at once (otherwise it updates by itself every 12 seconds, or every two minutes when signed in by email). Sockets toggled on the phone are picked up within a few seconds.
 
 ![Main window (dark theme): home tiles, a wide tile, a timer on a tile.](screenshots/en/01-main-dark.png)
 
