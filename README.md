@@ -14,11 +14,21 @@ A free Windows program that shows the sockets and switches of your Smart Life (T
 
 ## Download
 
-**Version 16.0.** [SmartLifeForWindows-16.0.exe](https://github.com/drugoj00/smart-life-for-windows/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/smart-life-for-windows/releases)
+**Version 17.0.** [SmartLifeForWindows-17.0.exe](https://github.com/drugoj00/smart-life-for-windows/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/smart-life-for-windows/releases)
 
-SHA-256: `6a79a750a28b174410ed549342c52e3a184c93e6ab765197633076624c21c82d`
+SHA-256: `2a5b51dbc8458b8021b9066ff74b30758713cb9fc31dad6f00d8af85f60cc06a`
 
-## What's new in 16.0
+## What's new in 17.0
+
+**New:**  
+You can choose the program icon: the "⋯" menu, "Program icon". There is "Default" and nine others (bulb, socket, home, Wi-Fi, bolt, thermometer, lock, camera, star)  
+"Your own file…" sets any .ico or .png as the icon  
+The chosen icon is used in the window title bar, the taskbar, the tray, and the shortcuts on the desktop and in the Start menu
+
+**Fixed:**  
+Closed camera and device windows no longer pile up in memory
+
+## What was new in 16.0
 
 **Fixed:**  
 If the network blocks the Tuya servers (at work, for example), signing in by email no longer says "once per 3 minutes" but names the address it cannot reach  
@@ -156,7 +166,7 @@ Windows 10 (version 1809 or newer) or Windows 11 (64-bit); a Smart Life (or Tuya
 
 ### 1. Installation
 
-Download the installer SmartLifeForWindows-16.0.exe and run it. Windows asks for permission: the program is installed into C:\Program Files\SmartLifeForWindows. If you decline, it goes into your user folder. In the installer window you can add a desktop shortcut (off by default) and launch the program right away. A Start menu shortcut is always created. The installer language (Russian, Ukrainian, English) follows the Windows language and can be changed with the list in the top right corner of the window.
+Download the installer SmartLifeForWindows-17.0.exe and run it. Windows asks for permission: the program is installed into C:\Program Files\SmartLifeForWindows. If you decline, it goes into your user folder. In the installer window you can add a desktop shortcut (off by default) and launch the program right away. A Start menu shortcut is always created. The installer language (Russian, Ukrainian, English) follows the Windows language and can be changed with the list in the top right corner of the window.
 
 Uninstall it the usual way: Windows Settings → Apps. The uninstaller asks whether to delete the saved sign-in too.
 
